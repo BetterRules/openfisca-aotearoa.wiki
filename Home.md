@@ -22,9 +22,9 @@ Within the [Student Allowances Regulations 1998](http://www.legislation.govt.nz/
 
     > does not include a person who is legally married but who does not have a spouse
 
-A dictionary definition of the word spouse is
+A dictionary definition of the word [spouse](https://www.collinsdictionary.com/dictionary/english/spouse) is
 
-    > Someone's spouse is the person they are [married to](https://www.collinsdictionary.com/dictionary/english/spouse).
+    > Someone's spouse is the person they are married to.
 
 This immediately creates a conundrum of how could this statement ever be true. The trick to solving this is that the same act also redefines what the common understanding is of the word "spouse" with the following definition:
     > spouse, in relation to an applicant, means a person who is legally married to that applicant if—
