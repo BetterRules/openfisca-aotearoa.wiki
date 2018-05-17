@@ -32,7 +32,7 @@ This immediately creates a conundrum of how could this statement ever be true. T
 > (a) both of them are of or over 24; or
 > (b) one or both of them are younger than 24 and at least 1 of them has a supported child 
 
-Technically the act has been drafted to discriminate against young married childless couples and it's this redefinition of the word spouse that we need to grapple with.
+Technically the act has been drafted to exclude young married childless couples and it's this redefinition of the word spouse that provides an elegant example for us to consider.
 
 Within OpenFisca the only limit to the ontology is that two terms cannot have the same name. Therefore when naming a term it's important to consider how it'll be perceived throughout the entire OpenFisca project. In the above example we therefore might therefore name the term "spouse" as:
 
@@ -41,6 +41,8 @@ or
 `spouse_as_defined_by_Student_Allowances_Regulations_1998`
 or
 `spouse_as_defined_by_student_allowances_regulations_1998`
+
+(Keen on feedback or other suggestions for this example)
 
 ### Getting Started
 
