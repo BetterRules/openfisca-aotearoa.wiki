@@ -62,11 +62,11 @@ values:
 
 Options include:
 
-1. A link direct to the appropriate section of the whole act (as in the above example)[http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html#DLM396495](http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html#DLM396495)
+1. A link direct to the appropriate section of the whole act (as in the above example) [http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html#DLM396495](http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html#DLM396495)
 
-2. A link direct to just the appropriate section (preferred for sections in large pieces of legislation)[http://www.legislation.govt.nz/act/public/1970/0137/latest/DLM396495.html](http://www.legislation.govt.nz/act/public/1970/0137/latest/DLM396495.html)
+2. A link direct to just the appropriate section (preferred for sections in large pieces of legislation) [http://www.legislation.govt.nz/act/public/1970/0137/latest/DLM396495.html](http://www.legislation.govt.nz/act/public/1970/0137/latest/DLM396495.html)
 
-3. A link to the whole piece of legislation (case of last resort) [http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html](http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html)
+3. A link to the whole piece of legislation (case of last resort)  [http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html](http://www.legislation.govt.nz/act/public/1970/0137/latest/whole.html)
 
 ### Time Periods
 
