@@ -48,7 +48,7 @@ The naming of things and the structure of the project is an essential and evolvi
 
 New Zealand legislation can be referenced on [legislation.govt.nz](http://www.legislation.govt.nz/).
 OpenFisca allows for direct referencing of parameters and variables. 
-When creating a parameter or variable include a reference as you believe most appropriate. Some examples of how that can be done with respects to the "age of majority" defined in the Age of Majority Act 1970.
+When creating a parameter or variable include a reference as you believe most appropriate. The following are some examples of how that can be done with respects to the "age of majority" defined in the Age of Majority Act 1970.
 
 The following links to the whole act, being a smaller document this could be considered the best approach.
 
