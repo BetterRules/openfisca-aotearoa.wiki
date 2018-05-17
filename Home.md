@@ -2,7 +2,7 @@
 
 ## Writing the Legislation
 
-Guide to writing legislation as code for Aotearoa New Zealand. This documentation is to be considered an introduction to OpenFisca and specifically how to approach OpenFisca Aotearoa. For technical documentation on OpenFisca please refer to the [Open Fisca Docs](http://openfisca.org/doc/)
+Guide to writing legislation as code for Aotearoa New Zealand. This documentation is to be considered an introduction to OpenFisca and specifically how to approach OpenFisca Aotearoa. For technical documentation on OpenFisca please refer to the [Open Fisca Docs](http://openfisca.org/doc/), if getting started read the [Key Concepts](http://openfisca.org/doc/key-concepts.html) section and also take note of [Variables](http://openfisca.org/doc/variables.html), [Parameters](http://openfisca.org/doc/parameters.html) and [Entities](http://openfisca.org/doc/coding-the-legislation/50_entities.html).
 
 ### Meta considerations
 
@@ -43,10 +43,6 @@ or
 `spouse_as_defined_by_student_allowances_regulations_1998`
 
 (Keen on feedback or other suggestions for this example)
-
-### Getting Started
-
-Review the [Key Concepts](http://openfisca.org/doc/key-concepts.html) on the OpenFisca documentation site. Also take note of [Variables](http://openfisca.org/doc/variables.html), [Parameters](http://openfisca.org/doc/parameters.html) and [Entities](http://openfisca.org/doc/coding-the-legislation/50_entities.html).
 
 ### Referencing Legislation
 
