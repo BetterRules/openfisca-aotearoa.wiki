@@ -1,6 +1,6 @@
 # OpenFisca Aotearoa Contributors Introduction
 
-## Writing the Legislation
+## Writing legislation as code
 
 Guide to writing legislation as code for Aotearoa New Zealand. This documentation is to be considered an introduction to OpenFisca and specifically how to approach OpenFisca Aotearoa. For technical documentation on OpenFisca please refer to the [Open Fisca Docs](http://openfisca.org/doc/) and if new to the project, start with the [Key Concepts](http://openfisca.org/doc/key-concepts.html) section and then [Variables](http://openfisca.org/doc/variables.html), [Parameters](http://openfisca.org/doc/parameters.html) and [Entities](http://openfisca.org/doc/coding-the-legislation/50_entities.html).
 
