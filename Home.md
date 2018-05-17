@@ -50,7 +50,7 @@ New Zealand legislation can be referenced on [legislation.govt.nz](http://www.le
 OpenFisca allows for direct referencing of parameters and variables. 
 When creating a parameter or variable include a reference as you believe most appropriate. The following are some examples of how that can be done with respects to the "age of majority" defined in the Age of Majority Act 1970.
 
-The following links to the whole act, being a smaller document this could be considered the best approach.
+This could be considered the best approach for this particular example, given that the act is quite a small document.
 
 ```yaml
 description: Age of majority (in years)
