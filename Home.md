@@ -70,7 +70,7 @@ Options include:
 
 ### Time Periods
 
-When working on computations, early consideration is needed to determine if the calculation should be based on a yearly or monthly period, see the OpenFisca docs on [periods](http://openfisca.org/doc/periodsinstants.html).
+When working on computations, early consideration is needed to determine if the calculation should be based on a yearly or monthly period, see the OpenFisca docs on [periods](http://openfisca.org/doc/periodsinstants.html). A quick rule of thumb: if you think it's a `year` period ask yourself: has or would the legislation change within one of these `year` periods?
 
 ### Parameters
 
