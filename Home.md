@@ -2,13 +2,13 @@
 
 ## Writing legislation as code
 
-Guide to writing legislation as code for Aotearoa New Zealand. This documentation is to be considered an introduction to OpenFisca and specifically how to approach OpenFisca Aotearoa. For technical documentation on OpenFisca please refer to the [Open Fisca Docs](http://openfisca.org/doc/) and if new to the project, start with the [Key Concepts](http://openfisca.org/doc/key-concepts.html) section and then [Variables](http://openfisca.org/doc/variables.html), [Parameters](http://openfisca.org/doc/parameters.html) and [Entities](http://openfisca.org/doc/coding-the-legislation/50_entities.html).
+A guide to writing legislation as code for Aotearoa New Zealand. This wiki is to be considered a quick introduction to OpenFisca Aotearoa, what it's about and how to get started. For technical documentation on the open-source project OpenFisca that OpenFisca Aotearoa is built on, please refer to the [Open Fisca Docs](http://openfisca.org/doc/).
 
 ### Meta considerations
 
 The goal of the project is foremost an accurate computational representation of Aotearoa's legislation. For programmers this can require losing some "best practice" habits in achieving optimal outcomes with respect to the legislation. This wiki's goal is give clarity and a sense of consistency to contributors contributing to OpenFisca Aotearoa. 
 
-Your first consideration when approaching this project is that it will never be finished because our legislative environment is unlikely to stop making changes any time soon. This makes good practice around change tracking essential. It's also envisaged that OpenFisca will be deployed per use rather than in a centralised manner. This frees the project to grow, adapt and distributes the responsibility of accurate/up-to-date deployments along with decisions required to upgrade with those deploying the instances. 
+The first consideration when approaching this project is that it will never be finished because New Zealand's Parliament is unlikely to stop writing law any time soon. This makes good practice around change tracking essential. It's also envisaged that OpenFisca Aotearoa will be deployed per use, rather than in a centralised manner. This frees the project to grow and adapt. It also distributes the responsibility of accurate/up-to-date deployments and the decision whether to upgrade a deployment with those deploying the instances. 
 
 The second consideration is that OpenFisca Aotearoa is more of a platform than a product and it sits on the OpenFisca Core which is the underlying computational engine. As a platform it has a very open folder structure and the organisation of file names and terminology is up to those working on the project.
 
@@ -42,7 +42,7 @@ or
 or
 `spouse_as_defined_by_student_allowances_regulations_1998`
 
-(Keen on feedback or other suggestions for this example)
+The naming of things and the structure of the project is an essential and evolving process that will become more clear as more legislation is coded.
 
 ### Referencing Legislation
 
