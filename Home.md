@@ -34,15 +34,11 @@ This immediately creates a conundrum of how could this statement ever be true. T
 
 Technically the act has been drafted to exclude young married childless couples and it's this redefinition of the word spouse that provides an elegant example for us to consider.
 
-Within OpenFisca the only limit to the ontology is that two terms cannot have the same name. Therefore when naming a term it's important to consider how it'll be perceived throughout the entire OpenFisca project. In the above example we therefore might therefore name the term "spouse" as:
+Within OpenFisca the only limit to the ontology is that two terms cannot have the same name. Therefore when naming a term it's important to consider how it'll be perceived throughout the entire OpenFisca project. In the above example we would identify a short descriptive tag for the legislative instrument, in this case `student_allowances` would be quite appropriate shortening of the act's name [Student Allowances Regulations 1998](http://www.legislation.govt.nz/regulation/public/1998/0277/latest/DLM259351.html). We would then name the term "spouse" by the most appropriate word followed by it's context.
 
 `spouse_as_defined_by_student_allowances`
-or
-`spouse_as_defined_by_Student_Allowances_Regulations_1998`
-or
-`spouse_as_defined_by_student_allowances_regulations_1998`
 
-The naming of things and the structure of the project is an essential and evolving process that will become more clear as more legislation is coded.
+The naming of things and the structure of the project is an essential and evolving process that will become more clear as more of Aotearoa's legislation is coded.
 
 ### Referencing Legislation
 
