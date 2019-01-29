@@ -70,7 +70,7 @@ When working on computations, early consideration is needed to determine if the 
 
 ### Parameters
 
-For a technical understanding of parameters please reference [docs.openfisca.org](https://openfisca.org/doc/parameters.html).
+For a technical understanding of parameters please reference [docs.openfisca.org](https://openfisca.org/doc/coding-the-legislation/legislation_parameters.html).
 
 When inputting parameters it's a good idea to ignore the basic programmer instincts of removing "duplicate code". In the cases that an Act has been reenacted and the parameter in question didn't change, reiterate the value for each year it's reenacted regardless of its value changing. This gives readers of the code a more complete understanding of the parameter's history. 
 
